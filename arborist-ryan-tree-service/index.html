@@ -18,7 +18,7 @@
 .hero-ryan .hero-grid{align-items:end}
 </style>
 </head>
-<body class="theme-ryan t01-b" data-variant="T01-B">
+<body class="theme-ryan t01-b" data-claim-slug="arborist-ryan-tree-service" data-variant="T01-B">
   <div class="preview-bar">
     <div class="wrap preview-bar-inner">
       <div class="preview-bar-text">
@@ -154,10 +154,9 @@
         </ul>
         <div class="price-addon"><strong>Optional:</strong> +$49/mo managed hosting, SSL, and quick edits. Cancel anytime.</div>
       </div>
-      <button class="stripe-btn" onclick="document.getElementById('checkoutStatus').style.display='block'">Proceed to $249 Stripe Checkout</button>
-      <div id="checkoutStatus" style="display:none;margin-top:12px;padding:12px 14px;background:#f5f5f7;border-radius:12px;font-size:14px;color:#1d1d1f;">
-        <strong>Preview mode:</strong> The Stripe checkout link (Perrill Enterprises LLC) goes live here once checkout is connected.
-      </div>
+      <a class="stripe-btn" id="claimCheckout" data-offer="claim" href="https://buy.stripe.com/test_7sY8wO3188rb5SYdLD2wU00?client_reference_id=arborist-ryan-tree-service">Claim for $249</a>
+      <a class="stripe-btn stripe-btn-secondary" id="claimHostingCheckout" data-offer="claim-hosting" href="https://buy.stripe.com/test_4gM9AS0T0gXH95agXP2wU01?client_reference_id=arborist-ryan-tree-service">Claim + hosting ($249 + $49/mo)</a>
+      <p class="checkout-status" id="checkoutStatus">Test mode · Stripe test checkout, no real charge.</p>
       <div class="stripe-note">Fulfilled by Perrill Enterprises LLC · No phone call required</div>
     </div>
   </div>
@@ -178,5 +177,6 @@
       window.addEventListener('load',sweep);
     })();
   </script>
+  <script src="../assets/claim-config.js" defer></script>
 </body>
 </html>
